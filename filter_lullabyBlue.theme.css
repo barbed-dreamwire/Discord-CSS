@@ -1,0 +1,32 @@
+/**
+ * @name Filter 1: Lullaby Blue
+ * @author Adam/Vyncent
+ * @description Blue-themed Exclusion & Overlay filter; Best used with Dark or Onyx theme.
+ * @version 1.0
+ * @source https://github.com/barbed-dreamwire/Discord-CSS
+ */
+
+body:before, body:after {
+    pointer-events: none;
+    z-index: 200;
+    content: " ";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vw;
+    width: 100%;
+
+}
+body:before {
+    background-color: #0f1240;
+    opacity: 1;
+    mix-blend-mode: exclusion;
+}
+body:after {
+    background-color: #8f9356;
+    opacity: 1;
+    mix-blend-mode: overlay;
+}
+html {
+    //filter: saturate(1.4) ;
+}
